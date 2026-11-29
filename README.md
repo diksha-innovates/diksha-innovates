@@ -31,6 +31,8 @@
   <li>🎯 Targeting <b>C++ Developer</b> and <b>AI/ML Engineer</b> roles (systems-level C++, recsys, search, applied CV/NLP) — this profile is the paper trail for that move.</li>
 </ul>
 
+📂 **[See every project →](https://github.com/diksha-innovates/project-index)** — what it solves, the tech stack, and a link, for all of the repos below the highlights.
+
 ---
 
 ### 🚀 Featured Builds
