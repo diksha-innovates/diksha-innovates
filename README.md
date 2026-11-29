@@ -31,7 +31,11 @@
   <li>🎯 Targeting <b>C++ Developer</b> and <b>AI/ML Engineer</b> roles (systems-level C++, recsys, search, applied CV/NLP) — this profile is the paper trail for that move.</li>
 </ul>
 
-📂 **[See every project →](https://github.com/diksha-innovates/project-index)** — what it solves, the tech stack, and a link, for all of the repos below the highlights.
+<p align="center">
+  <a href="https://github.com/diksha-innovates/project-index">
+    <img src="https://img.shields.io/badge/%F0%9F%93%82_Project_Index-All_36_repos_%C2%B7_tech_stack_%C2%B7_links-38BDF8?style=for-the-badge" alt="Project Index — all repos, tech stack, links" />
+  </a>
+</p>
 
 ---
 
